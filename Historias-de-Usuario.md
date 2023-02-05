@@ -1,6 +1,6 @@
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
-HU001 | Ingresar a la caja | Como usuario quiero ingresar a la caja de seguridad ingresando la clave maestra. Esta HU es necesaria pues permite usar la aplicacion. | @alvaro-salazar
+HU001 | Ingresar a la caja | Como usuario quiero ingresar a la caja de seguridad ingresando la clave maestra. Esta HU es necesaria pues permite usar la aplicacion. | <<@alvaro-salazar>>
 HU002 | Editar álbum | Como usuario quiero ver desde la pantalla principal el listado de elementos guardados con los detalles de nombre del elemento y tipo. Esta HU es necesaria pues permite conocer los elementos actualmente guardados. | <<@alvaro-salazar>>
 HU003 | Editar Elemento | Como usuario quiero editar un elemento seleccionado de la lista de elementos guardados. Esta HU es necesaria pues permite actualizar los datos del elemento. | <<@alvaro-salazar>>
 HU004 | Eliminar Elemento | Como usuario quiero eliminar un elemento seleccionado de la lista de elementos guardados. Esta HU es necesaria pues permite eliminar elementos que ya no existan. | <<@alvaro-salazar>>
