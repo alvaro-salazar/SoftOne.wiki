@@ -15,5 +15,4 @@ HU0012 | Editar Clave | Como usuario quiero editar una clave favorita. Esta HU e
 HU0013 | Eliminar Clave | Como usuario quiero eliminar una clave favorita. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | <<@alvaro-salazar>>
 HU0014 | Crear Clave | Como usuario quiero crear una clave favorita. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | <<@alvaro-salazar>>
 HU0015 | Reporte de Seguridad | Como usuario quiero un reporte de seguridad. Esta HU es necesaria para verificar el esta general de la seguridad de la cada por cada tipo de elemento. | <<@alvaro-salazar>>
-HU0016 | Calcular nivel seguridad | Como usuario quiero que el sistema calcule el nivel de seguridad. Esta HU es necesaria para determinar el nivel de seguridad de la caja. | <<@alvaro-salazar>>
-HU0017 | Cerrar Sesion | Como usuario quiero salir de la aplicación. Esta HU es necesaria para mantener segura la información. | <<@alvaro-salazar>>
+HU0016 | Cerrar Sesion | Como usuario quiero salir de la aplicación. Esta HU es necesaria para mantener segura la información. | <<@alvaro-salazar>>
